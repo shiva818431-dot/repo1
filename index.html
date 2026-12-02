@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manisha | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="#about">M<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="about">
+      <div>
+        <p class="eyebrow">HELLO, WORLD!</p>
+        <p class="branch-badge" id="branch"></p>
+        <h1>I'm <span id="name-highlight"></span>.</h1>
+        <p class="hero-description" id="bio"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work ↗</a>
+          <a class="button button-secondary" href="#hobbies">My interests</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="art-card">
+          <span class="code-symbol">&lt;/&gt;</span>
+          <span>curiosity → creativity</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Skills & tools</h2>
+        <p>A growing toolkit for turning ideas into real things.</p>
+      </div>
+      <div class="skills-grid" id="skills-list"></div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW THINGS I'VE MADE</p>
+        <h2>Featured projects</h2>
+        <p>Small experiments and learning by building.</p>
+      </div>
+      <div class="projects-grid" id="projects-list"></div>
+    </section>
+
+    <section class="section container" id="hobbies">
+      <div class="section-heading">
+        <p class="eyebrow">OUTSIDE THE CODE EDITOR</p>
+        <h2>Hobbies & interests</h2>
+      </div>
+      <div class="hobbies-grid" id="hobbies-list"></div>
+
+      <div class="add-hobby-panel">
+        <div>
+          <h3>Something new?</h3>
+          <p>Try typing 🎸 Guitar.</p>
+        </div>
+        <form id="hobby-form">
+          <input id="hobby-input" type="text" placeholder="Enter a hobby..." required>
+          <button class="button button-primary" type="submit">+ Add Hobby</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand" href="#about" id="footer-name"></a>
+      <p>Made with curiosity and code.</p>
+      <div class="social-links">
+        <a id="github-link" target="_blank" rel="noopener">GitHub ↗</a>
+        <a id="linkedin-link" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <p>© <span id="year"></span> <span id="copyright-name"></span></p>
+    </div>
+  </footer>
+</body>
+</html>
